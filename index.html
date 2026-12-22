@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gift Tree</title>
+</head>
+<dialog id = "writeBox">
+    <form id = "form">
+        <h2> Send a message!</h2>
+        <p>Pick an ornament:</p>
+        <div id="picker">
+            <label><input type="radio" name="gift" value="gift1.png" checked><img src = "gift1.png" alt = "Ornament 1"></label>
+            <label><input type="radio" name="gift" value="gift2.png"><img src = "gift2.png" alt = "Ornament 2"></label>
+            <label><input type="radio" name="gift" value="gift3.png"><img src = "gift3.png" alt = "Ornament 3"></label>
+        </div>
+        <label for="nameInput">your name</label>
+        <input id = "nameInput" type="text" maxlength="30" required>
+
+        <label for="messageInput">your message</label>
+        <textarea id="messageInput" maxLength="200" rows="4" required></textarea>
+
+        <button type = "submit">Hang the ornament on the tree!</button>
+        <button type = "button" id="formCancel" class = "outline"> Cancel </button>
+
+
+    </form>
+</dialog>
+
+<dialog id="readBox">
+    <img id="readGift" alt="" width="80">
+    <p id="readMessage"></p>
+    <p id="readName" class="note"></p>
+    <button id="closeButton" class="outline">close</button>
+</dialog>
+<body>
+    <h1>Send me messages!</h1>
+    <p id="count">0 messages!</p>
+    <p>Christmas is the day that holds all time together. — Alexander Smith </p>
+    <div id="tree">
+        <img src="tree.png" alt="Christmas Tree">
+    </div>
+    <p id="hint" hidden>Click the tree to send a message.</p>
+    <button id = "hangButton" class = "outline"> Leave a gift!</button>
+    <button id = "cancelButton" class = "outline" hidden> Cancel </button>
+    <link rel = "stylesheet" href = "main.css">
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src ="script.js"></script>
+</body>
+</html>
